@@ -9,7 +9,7 @@ Built as the example project of the Reproducible and Open Science lessons.
 The analysis steps follow the Data Carpentry lesson *Wrangling
 Genomics* (CC BY 4.0).
 
-Author: Daria Name ([ORCID](https://orcid.org/0009-0002-9707-1915))
+Author: Daria Khardikova ([ORCID](https://orcid.org/0009-0002-9707-1915))
 
 ## Publication
 
